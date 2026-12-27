@@ -1,0 +1,37 @@
+﻿=== GIT LOCAL REPOSITORY VERIFICATION ===
+Repository Path : C:\Users\SANTHOSH\.gemini\antigravity\scratch\BIT_OPEN_HIRING_WEEK_1\DOMAIN_1_NVIDIA
+Timestamp       : 2026-12-27 15.50.28
+--- git branch -vv ---
+* main a516f07 Week 1: Add baseline diagnostics, verified exercises, and evidence logs
+--- git status ---
+On branch main
+nothing to commit, working tree clean
+--- git log --stat -n 1 ---
+commit a516f07e70aaa3112f835e85dc9779cfb11c1c5d
+Author: surendhar-sura <surendhar21clever@gmail.com>
+Date:   Sun Dec 27 15:50:28 2026 +0530
+
+    Week 1: Add baseline diagnostics, verified exercises, and evidence logs
+
+ .gitignore                               |   6 +
+ README.md                                |  77 ++++++++++
+ baseline/nvidia_baseline_assessment.py   | 247 +++++++++++++++++++++++++++++++
+ baseline/nvidia_baseline_record.json     |  47 ++++++
+ baseline/nvidia_baseline_record.md       |  48 ++++++
+ evidence/baseline_bank_validation.txt    |   1 +
+ evidence/day3_io_output.txt              |   8 +
+ evidence/env_verification_log.txt        |  15 ++
+ evidence/env_verification_result.json    |  42 ++++++
+ evidence/exercises_test_output.txt       |  21 +++
+ evidence/exercises_test_results.json     | 193 ++++++++++++++++++++++++
+ source_code/day2_env_verify.py           | 112 ++++++++++++++
+ source_code/day3_variables_io.py         |  70 +++++++++
+ source_code/ex01_even_odd_classifier.py  |  24 +++
+ source_code/ex02_number_sign_analyzer.py |  27 ++++
+ source_code/ex03_largest_of_three.py     |  27 ++++
+ source_code/ex04_multiplication_table.py |  30 ++++
+ source_code/ex05_sum_1_to_n.py           |  34 +++++
+ source_code/run_all_tests.py             | 102 +++++++++++++
+ 19 files changed, 1131 insertions(+)
+--- git remote -v ---
+(No remote configured yet - PENDING STUDENT ACTION: push to GitHub)
