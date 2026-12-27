@@ -1,0 +1,47 @@
+{
+  "student_name": "SURENDHAR S",
+  "register_number": "7376251CS437",
+  "department": "Computer Science and Engineering (CSE)",
+  "year": "II Year",
+  "domain": "Domain 1 - AI & Data Intelligence",
+  "challenge_name": "NVIDIA AI / Technology Student Programs",
+  "catalogue_reference": "Challenge #3: AI / technology student programs (Organizer: NVIDIA)",
+  "mandatory_week_1_task": "Create a GitHub repository and record baseline results",
+  "verified_timestamp": "2026-12-27 15:44:40 IST",
+  "personal_mcq_assessment": {
+    "status": "PENDING STUDENT ACTION",
+    "total_questions": 15,
+    "bank_validation": "PASSED (15/15 questions validated)",
+    "score": null,
+    "categories": {
+      "Python Knowledge": 5,
+      "Logical Reasoning": 5,
+      "Basic Data Literacy": 5
+    }
+  },
+  "environment_baseline": {
+    "python_active": "2.7.17 (C:\\Python27\\python.exe)",
+    "pip": "19.2.3",
+    "python3": "PENDING STUDENT ACTION (Windows Store stub only)",
+    "jupyter": "PENDING STUDENT ACTION (Not installed)",
+    "git": "2.53.0.windows.1 (user.name=surendhar-sura)",
+    "vscode": "1.147.0"
+  },
+  "practical_coding_baseline": {
+    "day3_variables_io": "1/1 PASS",
+    "day4_five_exercises": "15/15 cases PASS (total 16/16 test suite cases PASS)",
+    "exercises_covered": [
+      "ex01_even_odd_classifier.py",
+      "ex02_number_sign_analyzer.py",
+      "ex03_largest_of_three.py",
+      "ex04_multiplication_table.py",
+      "ex05_sum_1_to_n.py"
+    ]
+  },
+  "github_repository": {
+    "suggested_name": "BIT-Open-Hiring-Domain-1-NVIDIA",
+    "local_git_initialized": true,
+    "remote_published": false,
+    "url_status": "PENDING STUDENT ACTION"
+  }
+}

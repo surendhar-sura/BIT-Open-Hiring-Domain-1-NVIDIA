@@ -1,0 +1,1 @@
+﻿Bank validation PASSED: 15 questions -> {'Logical Reasoning': 5, 'Basic Data Literacy': 5, 'Python Knowledge': 5}

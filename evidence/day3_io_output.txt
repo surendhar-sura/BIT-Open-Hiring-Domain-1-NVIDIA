@@ -1,0 +1,8 @@
+﻿=== DAY 3: VARIABLES, DATA TYPES & FORMATTED I/O ===
+Student Name        : SURENDHAR S | type: str
+Problems Solved     : 5 | type: int
+Hours Practiced     : 3.5 | type: float
+Python 3 Ready Flag : False | type: bool
+Topics Practised    : ['variables', 'data_types', 'type_casting', 'formatted_io'] | type: list
+True Division (n/5) : 1.0 -> Completion %: 100.0
+Floor Division (n//2): 2

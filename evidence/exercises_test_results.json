@@ -1,0 +1,193 @@
+{
+  "python_version": "2.7.17", 
+  "passed_cases": 16, 
+  "timestamp": "2026-12-27 15:44:41", 
+  "total_cases": 16, 
+  "failed_cases": 0, 
+  "cases": [
+    {
+      "passed": true, 
+      "stdout": "=== DAY 3: VARIABLES, DATA TYPES & FORMATTED I/O ===\r\nStudent Name        : SURENDHAR S | type: str\r\nProblems Solved     : 5 | type: int\r\nHours Practiced     : 3.5 | type: float\r\nPython 3 Ready Flag : False | type: bool\r\nTopics Practised    : ['variables', 'data_types', 'type_casting', 'formatted_io'] | type: list\r\nTrue Division (n/5) : 1.0 -> Completion %: 100.0\r\nFloor Division (n//2): 2", 
+      "args": [
+        "--demo"
+      ], 
+      "exit_code": 0, 
+      "script": "day3_variables_io.py", 
+      "stderr": "", 
+      "expected": "Completion %: 100.0"
+    }, 
+    {
+      "passed": true, 
+      "stdout": "42 is Even", 
+      "args": [
+        "42"
+      ], 
+      "exit_code": 0, 
+      "script": "ex01_even_odd_classifier.py", 
+      "stderr": "", 
+      "expected": "42 is Even"
+    }, 
+    {
+      "passed": true, 
+      "stdout": "-7 is Odd", 
+      "args": [
+        "-7"
+      ], 
+      "exit_code": 0, 
+      "script": "ex01_even_odd_classifier.py", 
+      "stderr": "", 
+      "expected": "-7 is Odd"
+    }, 
+    {
+      "passed": true, 
+      "stdout": "0 is Even", 
+      "args": [
+        "0"
+      ], 
+      "exit_code": 0, 
+      "script": "ex01_even_odd_classifier.py", 
+      "stderr": "", 
+      "expected": "0 is Even"
+    }, 
+    {
+      "passed": true, 
+      "stdout": "19 is Positive", 
+      "args": [
+        "19"
+      ], 
+      "exit_code": 0, 
+      "script": "ex02_number_sign_analyzer.py", 
+      "stderr": "", 
+      "expected": "19 is Positive"
+    }, 
+    {
+      "passed": true, 
+      "stdout": "-4.5 is Negative", 
+      "args": [
+        "-4.5"
+      ], 
+      "exit_code": 0, 
+      "script": "ex02_number_sign_analyzer.py", 
+      "stderr": "", 
+      "expected": "-4.5 is Negative"
+    }, 
+    {
+      "passed": true, 
+      "stdout": "0 is Zero", 
+      "args": [
+        "0"
+      ], 
+      "exit_code": 0, 
+      "script": "ex02_number_sign_analyzer.py", 
+      "stderr": "", 
+      "expected": "0 is Zero"
+    }, 
+    {
+      "passed": true, 
+      "stdout": "Largest of (12, 45, 30) is 45", 
+      "args": [
+        "12", 
+        "45", 
+        "30"
+      ], 
+      "exit_code": 0, 
+      "script": "ex03_largest_of_three.py", 
+      "stderr": "", 
+      "expected": "is 45"
+    }, 
+    {
+      "passed": true, 
+      "stdout": "Largest of (-10, -3, -25) is -3", 
+      "args": [
+        "-10", 
+        "-3", 
+        "-25"
+      ], 
+      "exit_code": 0, 
+      "script": "ex03_largest_of_three.py", 
+      "stderr": "", 
+      "expected": "is -3"
+    }, 
+    {
+      "passed": true, 
+      "stdout": "Largest of (8, 8, 5) is 8", 
+      "args": [
+        "8", 
+        "8", 
+        "5"
+      ], 
+      "exit_code": 0, 
+      "script": "ex03_largest_of_three.py", 
+      "stderr": "", 
+      "expected": "is 8"
+    }, 
+    {
+      "passed": true, 
+      "stdout": "7 x 1 = 7\r\n7 x 2 = 14\r\n7 x 3 = 21\r\n7 x 4 = 28\r\n7 x 5 = 35", 
+      "args": [
+        "7", 
+        "5"
+      ], 
+      "exit_code": 0, 
+      "script": "ex04_multiplication_table.py", 
+      "stderr": "", 
+      "expected": "7 x 5 = 35"
+    }, 
+    {
+      "passed": true, 
+      "stdout": "12 x 1 = 12\r\n12 x 2 = 24\r\n12 x 3 = 36\r\n12 x 4 = 48\r\n12 x 5 = 60\r\n12 x 6 = 72\r\n12 x 7 = 84\r\n12 x 8 = 96\r\n12 x 9 = 108\r\n12 x 10 = 120", 
+      "args": [
+        "12", 
+        "10"
+      ], 
+      "exit_code": 0, 
+      "script": "ex04_multiplication_table.py", 
+      "stderr": "", 
+      "expected": "12 x 10 = 120"
+    }, 
+    {
+      "passed": true, 
+      "stdout": "Sum 1 to 10 = 55", 
+      "args": [
+        "10"
+      ], 
+      "exit_code": 0, 
+      "script": "ex05_sum_1_to_n.py", 
+      "stderr": "", 
+      "expected": "Sum 1 to 10 = 55"
+    }, 
+    {
+      "passed": true, 
+      "stdout": "Sum 1 to 0 = 0", 
+      "args": [
+        "0"
+      ], 
+      "exit_code": 0, 
+      "script": "ex05_sum_1_to_n.py", 
+      "stderr": "", 
+      "expected": "Sum 1 to 0 = 0"
+    }, 
+    {
+      "passed": true, 
+      "stdout": "Sum 1 to 100 = 5050", 
+      "args": [
+        "100"
+      ], 
+      "exit_code": 0, 
+      "script": "ex05_sum_1_to_n.py", 
+      "stderr": "", 
+      "expected": "Sum 1 to 100 = 5050"
+    }, 
+    {
+      "passed": true, 
+      "stdout": "Validation Error: N must be non-negative (got -5).", 
+      "args": [
+        "-5"
+      ], 
+      "exit_code": 1, 
+      "script": "ex05_sum_1_to_n.py", 
+      "stderr": "", 
+      "expected": "Validation Error:"
+    }
+  ]
+}

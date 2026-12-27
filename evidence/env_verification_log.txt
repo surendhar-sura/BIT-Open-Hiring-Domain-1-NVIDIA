@@ -1,0 +1,15 @@
+﻿=== DOMAIN 1 (NVIDIA) - DAY 2 ENVIRONMENT AUDIT ===
+Timestamp   : 2026-12-27 15:44:37
+Host OS     : Windows-10-10.0.19041
+Active Py   : C:\Python27\python.exe -> 2.7.17
+-------------------------------------------------------
+[INSTALLED_LEGACY] Python (Active PATH): Python 2.7.17 at C:\Python27\python.exe
+[PENDING_INSTALL ] Python 3.x (python3): Python was not found; run without arguments to install from the Microsoft Store, or disable this shortcut from Settings > Apps > Advanced app settings > App execution aliases.
+[VERIFIED        ] pip Package Manager: pip 19.2.3 from C:\Python27\lib\site-packages\pip (python 2.7)
+[PENDING_INSTALL ] Jupyter Notebook: 'jupyter' is not recognized as an internal or external command,
+
+operable program or batch file.
+[VERIFIED        ] Git CLI: git version 2.53.0.windows.1 | user=surendhar-sura
+[VERIFIED        ] VS Code IDE: 1.147.0 | 8a14f0cc1b08d531eb83255ea3764ae22aa932b5 | x64
+-------------------------------------------------------
+Saved structured audit JSON to: C:\Users\SANTHOSH\.gemini\antigravity\scratch\BIT_OPEN_HIRING_WEEK_1\DOMAIN_1_NVIDIA\evidence\env_verification_result.json

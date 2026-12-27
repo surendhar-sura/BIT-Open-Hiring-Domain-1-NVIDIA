@@ -1,0 +1,42 @@
+{
+  "timestamp": "2026-12-27 15:44:37", 
+  "os": "Windows-10-10.0.19041", 
+  "checks": [
+    {
+      "status": "INSTALLED_LEGACY", 
+      "tool": "Python (Active PATH)", 
+      "detail": "Python 2.7.17 at C:\\Python27\\python.exe"
+    }, 
+    {
+      "status": "PENDING_INSTALL", 
+      "tool": "Python 3.x (python3)", 
+      "detail": "Python was not found; run without arguments to install from the Microsoft Store, or disable this shortcut from Settings > Apps > Advanced app settings > App execution aliases."
+    }, 
+    {
+      "status": "VERIFIED", 
+      "tool": "pip Package Manager", 
+      "detail": "pip 19.2.3 from C:\\Python27\\lib\\site-packages\\pip (python 2.7)"
+    }, 
+    {
+      "status": "PENDING_INSTALL", 
+      "tool": "Jupyter Notebook", 
+      "detail": "'jupyter' is not recognized as an internal or external command,\r\noperable program or batch file."
+    }, 
+    {
+      "status": "VERIFIED", 
+      "tool": "Git CLI", 
+      "detail": "git version 2.53.0.windows.1 | user=surendhar-sura"
+    }, 
+    {
+      "status": "VERIFIED", 
+      "tool": "VS Code IDE", 
+      "detail": "1.147.0 | 8a14f0cc1b08d531eb83255ea3764ae22aa932b5 | x64"
+    }
+  ], 
+  "active_python": {
+    "executable": "C:\\Python27\\python.exe", 
+    "version": "2.7.17", 
+    "major_version": 2, 
+    "python3_compliant": false
+  }
+}

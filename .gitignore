@@ -1,0 +1,6 @@
+*.pyc
+__pycache__/
+.ipynb_checkpoints/
+.vscode/
+*.tmp
+nvidia_personal_attempt.json

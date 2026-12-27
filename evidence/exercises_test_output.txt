@@ -1,0 +1,21 @@
+﻿=== DOMAIN 1 (NVIDIA) - AUTOMATED PYTHON TEST EXECUTION ===
+Python Runtime: 2.7.17 | Timestamp: 2026-12-27 15:44:40
+--------------------------------------------------------------------
+[PASS] day3_variables_io.py --demo -> === DAY 3: VARIABLES, DATA TYPES & FORMATTED I/O ===
+[PASS] ex01_even_odd_classifier.py 42 -> 42 is Even
+[PASS] ex01_even_odd_classifier.py -7 -> -7 is Odd
+[PASS] ex01_even_odd_classifier.py 0 -> 0 is Even
+[PASS] ex02_number_sign_analyzer.py 19 -> 19 is Positive
+[PASS] ex02_number_sign_analyzer.py -4.5 -> -4.5 is Negative
+[PASS] ex02_number_sign_analyzer.py 0 -> 0 is Zero
+[PASS] ex03_largest_of_three.py 12 45 30 -> Largest of (12, 45, 30) is 45
+[PASS] ex03_largest_of_three.py -10 -3 -25 -> Largest of (-10, -3, -25) is -3
+[PASS] ex03_largest_of_three.py 8 8 5 -> Largest of (8, 8, 5) is 8
+[PASS] ex04_multiplication_table.py 7 5 -> 7 x 1 = 7
+[PASS] ex04_multiplication_table.py 12 10 -> 12 x 1 = 12
+[PASS] ex05_sum_1_to_n.py 10 -> Sum 1 to 10 = 55
+[PASS] ex05_sum_1_to_n.py 0 -> Sum 1 to 0 = 0
+[PASS] ex05_sum_1_to_n.py 100 -> Sum 1 to 100 = 5050
+[PASS] ex05_sum_1_to_n.py -5 -> Validation Error: N must be non-negative (got -5).
+--------------------------------------------------------------------
+SUMMARY: 16/16 test cases PASSED
