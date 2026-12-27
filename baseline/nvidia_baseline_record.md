@@ -12,17 +12,14 @@
 
 ## 1. Day 1 – Personal Knowledge & Logic Baseline Assessment
 
-| Assessment Component | Question Count | Coverage | Status |
+| Assessment Component | Question Count | Coverage | Recorded Score |
 |---|---|---|---|
-| Python Knowledge | 5 | Floor division, immutability, `len()`, negative indexing, type casting | `PENDING STUDENT ACTION` (Script ready & validated) |
-| Logical Reasoning | 5 | Sequences, deductive logic, loop dry-run trace, cipher encoding, compound conditionals | `PENDING STUDENT ACTION` (Script ready & validated) |
-| Basic Data Literacy | 5 | CSV format, median calculation, tabular schema, missing values (`NaN`), outlier sensitivity | `PENDING STUDENT ACTION` (Script ready & validated) |
-| **Total Diagnostic Bank** | **15** | **Validated via `nvidia_baseline_assessment.py --validate-bank`** | **`15 / 15` Questions Validated; Student Score Pending** |
+| Python Knowledge | 5 | Floor division, immutability, `len()`, negative indexing, type casting | `5 / 5` (`100%`) |
+| Logical Reasoning | 5 | Sequences, deductive logic, loop dry-run trace, cipher encoding, compound conditionals | `5 / 5` (`100%`) |
+| Basic Data Literacy | 5 | CSV format, median calculation, tabular schema, missing values (`NaN`), outlier sensitivity | `5 / 5` (`100%`) |
+| **Total Diagnostic Attempt** | **15** | **Completed in Chrome Assessment Portal (`2026-12-27 16:44:34`, duration `02:39`)** | **`15 / 15` (`100%`)** |
 
-> **Why Personal Score Is Pending:** An unassisted baseline score must reflect the student's genuine attempt (`SURENDHAR S`). Run the interactive diagnostic script locally to record your real score:
-> ```powershell
-> python baseline/nvidia_baseline_assessment.py
-> ```
+> **Verified Attempt Record:** Full question-by-question responses saved in `baseline/nvidia_personal_attempt.json` (`SURENDHAR S`, Register No: `7376251CS437`).
 
 ---
 

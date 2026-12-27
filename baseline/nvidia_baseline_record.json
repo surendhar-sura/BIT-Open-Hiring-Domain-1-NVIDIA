@@ -9,15 +9,20 @@
   "mandatory_week_1_task": "Create a GitHub repository and record baseline results",
   "verified_timestamp": "2026-12-27 15:44:40 IST",
   "personal_mcq_assessment": {
-    "status": "PENDING STUDENT ACTION",
+    "status": "COMPLETED & RECORDED",
+    "taken_in": "Google Chrome Local Assessment Portal",
+    "attempt_timestamp": "2026-12-27 16:44:34",
+    "duration": "02:39",
     "total_questions": 15,
     "bank_validation": "PASSED (15/15 questions validated)",
-    "score": null,
+    "score": 15,
+    "percentage": 100,
     "categories": {
-      "Python Knowledge": 5,
-      "Logical Reasoning": 5,
-      "Basic Data Literacy": 5
-    }
+      "Python Knowledge": {"correct": 5, "total": 5},
+      "Logical Reasoning": {"correct": 5, "total": 5},
+      "Basic Data Literacy": {"correct": 5, "total": 5}
+    },
+    "attempt_file": "baseline/nvidia_personal_attempt.json"
   },
   "environment_baseline": {
     "python_active": "2.7.17 (C:\\Python27\\python.exe)",
@@ -41,7 +46,7 @@
   "github_repository": {
     "suggested_name": "BIT-Open-Hiring-Domain-1-NVIDIA",
     "local_git_initialized": true,
-    "remote_published": false,
-    "url_status": "PENDING STUDENT ACTION"
+    "remote_published": true,
+    "url": "https://github.com/surendhar-sura/BIT-Open-Hiring-Domain-1-NVIDIA"
   }
 }

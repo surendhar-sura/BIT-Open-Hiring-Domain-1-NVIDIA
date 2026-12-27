@@ -46,8 +46,8 @@ DOMAIN_1_NVIDIA/
 | Git CLI | Verified | `git version 2.53.0.windows.1` (`user.name = surendhar-sura`) |
 | VS Code IDE | Verified | `1.147.0` (`x64`) |
 | Day 3 & Day 4 Python Suite | Verified (`16/16 PASS`) | All 16 test cases executed cleanly via `run_all_tests.py` |
-| Day 1 Personal MCQ Attempt | **PENDING STUDENT ACTION** | Run `python baseline/nvidia_baseline_assessment.py` |
-| GitHub Remote Push | **PENDING STUDENT ACTION** | Local Git repo initialized; push to `BIT-Open-Hiring-Domain-1-NVIDIA` |
+| Day 1 Personal MCQ Attempt | **COMPLETED (`15/15`, `100%`)** | Recorded via Chrome Assessment Portal (`2026-12-27 16:44:34`, duration `02:39`) in `baseline/nvidia_personal_attempt.json` |
+| GitHub Remote Push | **PUBLISHED & VERIFIED** | Pushed to `https://github.com/surendhar-sura/BIT-Open-Hiring-Domain-1-NVIDIA` (`main`) |
 
 ---
 
@@ -68,10 +68,6 @@ python baseline/nvidia_baseline_assessment.py --validate-bank
 python baseline/nvidia_baseline_assessment.py
 ```
 
-## Publishing to GitHub (Pending Student Action)
+## GitHub Repository URL
 
-```powershell
-git remote add origin https://github.com/surendhar-sura/BIT-Open-Hiring-Domain-1-NVIDIA.git
-git branch -M main
-git push -u origin main
-```
+- `https://github.com/surendhar-sura/BIT-Open-Hiring-Domain-1-NVIDIA` (`main` branch pushed & verified)
